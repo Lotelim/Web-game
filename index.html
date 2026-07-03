@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Launcher page for a mini arcade featuring a PixiJS space shooter and a Three.js 3D scene." />
+  <title>Mini Arcade Launcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <span class="nav-title">🕹️ Mini Arcade</span>
+      <div class="nav-buttons">
+        <button id="btn-pixi" class="nav-btn active" data-target="pixi-game.html">Space Shooter</button>
+        <button id="btn-three" class="nav-btn" data-target="three-scene.html">3D Scene</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="content-grid">
+    <section class="card" id="pixi-card">
+      <h2>PixiJS Space Shooter</h2>
+      <p>
+        A 2D top-down space shooter built with PixiJS. Pilot your ship with the
+        arrow keys, blast incoming enemies with the space bar, and rack up your
+        score before you run out of lives. Built with pooled bullets, layered
+        containers, and a live HUD.
+      </p>
+      <button class="play-btn" data-target="pixi-game.html">Play Space Shooter</button>
+    </section>
+
+    <section class="card" id="three-card">
+      <h2>Three.js 3D Scene</h2>
+      <p>
+        An interactive 3D scene rendered with Three.js. Two rotating meshes sit
+        under ambient and directional lighting. Drag your mouse to orbit the
+        camera around the scene, and scroll to zoom in and out.
+      </p>
+      <button class="play-btn" data-target="three-scene.html">Explore 3D Scene</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Tohar and Lotem</p>
+  </footer>
+
+  <script src="launcher.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An interactive 3D scene built with Three.js." />
+  <title>3D Scene — Three.js</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <span class="nav-title">🕹️ Mini Arcade</span>
+      <button class="back-btn" onclick="window.location.href='index.html'">← Back to Launcher</button>
+    </nav>
+  </header>
+
+  <main class="game-wrap">
+    <h2>3D Scene</h2>
+    <p style="color:var(--color-text-muted)">Drag to orbit &middot; Scroll to zoom</p>
+    <div id="three-container"></div>
+  </main>
+
+  <footer>
+    <p>Built by Tohar and Lotem</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="three-scene.js"></script>
+</body>
+</html>
